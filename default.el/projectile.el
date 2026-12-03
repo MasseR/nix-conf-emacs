@@ -11,5 +11,6 @@
    "configure.ac" "cscope.out" "package.yaml" "*.cabal" "flake.nix"))
   (my/leader
     "ps" 'projectile-switch-project
+    "pc" 'projectile-compile-project
     )
   )
