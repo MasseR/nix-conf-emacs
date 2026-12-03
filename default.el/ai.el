@@ -13,7 +13,7 @@
   (setq agent-shell-prefer-viewport-interaction nil)
   ;; Evil leader keybindings for agent-shell
   (my/leader
-    "AA" 'agent-shell              ; Start/reuse agent shell
+    "AA" 'agent-shell-dashboard    ; Open dashboard
     "An" 'agent-shell-new-shell    ; New session
     "At" 'agent-shell-toggle       ; Show/hide agent shell
     "Ao" 'agent-shell-other-buffer ; Switch to associated buffer
